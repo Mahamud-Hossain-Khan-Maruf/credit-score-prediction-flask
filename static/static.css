@@ -1,0 +1,218 @@
+/* ==========================================================
+   Google Font
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================================
+   Body
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(
+        135deg,
+        #4facfe,
+        #00f2fe
+    );
+
+    min-height:100vh;
+
+}
+
+/* ==========================================================
+   Main Card
+========================================================== */
+
+.main-card{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.18);
+
+}
+
+/* ==========================================================
+   Heading
+========================================================== */
+
+h1{
+
+    font-weight:700;
+
+    color:#0d6efd;
+
+}
+
+p{
+
+    font-size:17px;
+
+}
+
+/* ==========================================================
+   Labels
+========================================================== */
+
+label{
+
+    font-weight:600;
+
+    margin-bottom:6px;
+
+    color:#444;
+
+}
+
+/* ==========================================================
+   Input Box
+========================================================== */
+
+.form-control{
+
+    border-radius:12px;
+
+    height:50px;
+
+    border:1px solid #dcdcdc;
+
+    transition:.3s;
+
+}
+
+.form-control:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 12px rgba(13,110,253,.3);
+
+}
+
+/* ==========================================================
+   Button
+========================================================== */
+
+.btn-primary{
+
+    background:#0d6efd;
+
+    border:none;
+
+    border-radius:40px;
+
+    padding:14px 45px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    background:#0056d6;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
+
+/* ==========================================================
+   Prediction Card
+========================================================== */
+
+.result-card{
+
+    margin-top:40px;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    background:#f8f9fa;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+
+}
+
+.result-card h3{
+
+    color:#666;
+
+    margin-bottom:15px;
+
+}
+
+.prediction-text{
+
+    color:#198754;
+
+    font-size:45px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+/* ==========================================================
+   Responsive
+========================================================== */
+
+@media(max-width:992px){
+
+    .main-card{
+
+        padding:30px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .main-card{
+
+        padding:20px;
+
+    }
+
+    h1{
+
+        font-size:30px;
+
+    }
+
+    .prediction-text{
+
+        font-size:34px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .btn-primary{
+
+        width:100%;
+
+    }
+
+}
